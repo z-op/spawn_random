@@ -7,7 +7,7 @@ local S = minetest.get_translator("spawn_random")
 
 -- Конфигурация по умолчанию
 local DEFAULT_CONFIG = {
-    radius = 2000,  -- Уменьшим радиус для повышения успешности
+    radius = 64,  -- Уменьшим радиус для повышения успешности
     max_attempts = 200,  -- Увеличим попытки
     use_beds = true,
     use_static_spawnpoint_as_center = true,
